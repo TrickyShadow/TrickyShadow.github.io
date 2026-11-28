@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.82",
+  "date": "2026-11-28",
+  "notes": "### Changes\n## 🔧 Changes\n## ✨ New\n- ⚔️ Clan Wars (new War tab in your clan): each week your clan is matched against another. Score points Monday to Saturday with each day's tasks, and the clan with the most points wins. Sunday is results: claim your war chest and milestone rewards."
+ },
+ {
   "version": "1.0.81",
   "date": "2026-11-28",
   "notes": "### Changes\n## 🔧 Changes\n- 💎 The Yggdrasil tech tree now shows your gems next to Wisdom.\n- 💎 Gem prices and rewards (Create Clan, achievement rewards) now use the painted gem icon.\n- 🐉 Finishing a Clan Boss fight now takes you back to the Boss tab instead of the clan's main page.\n## 🐛 Fixes\n- 🗝️ Tapping Sweep quickly in a dungeon no longer uses a second key while the first sweep's rewards are showing."
