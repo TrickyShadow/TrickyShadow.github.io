@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.99",
+  "date": "2026-12-07",
+  "notes": "### ✨ New\n- 📊 Clan Wars: the War tab shows your clan's War Rating on a tier bar, with how far it is to the next tier.\n- ⏳ Clan Wars: if you join a clan mid-war, the War tab now shows who your clan is fighting and each day's tasks while you sit this one out.\n- 📜 Settings has a new Patch notes button, so you can read the latest update notes any time.\n\n### 🔧 Changes\n- 🐉 Clan Boss: each clan's boss now grows with the clan. Break 15 or more bars and next week's boss is much tougher, sized to how hard your clan hit; break 5 or fewer and it gets easier.\n- 🏅 Clan tiers now move only with Clan War results: win a war to go up a tier, lose one to go down. Higher tiers still give bigger Clan Boss rewards.\n- 🏅 Clan tiers now follow your clan's War Rating: each tier has a fixed score (C at 1100, then every 100 up to SSS at 1800). Win Clan Wars to climb past it, lose and you can drop below. Higher tiers still give bigger Clan Boss rewards.\n- ⚖️ Yggdrasil: War Cry and Battle Fury now give the same attack speed, Treasure Map and Dungeon Delver the same dungeon rewards, and Nest Finder and Egg Seeker the same chance of double pet eggs. Each pair adds up to the same total as before.\n\n### 🐛 Fixes\n- 🏰 The Dungeons list scrolls and runs much more smoothly."
+ },
+ {
   "version": "1.0.98",
   "date": "2026-12-07",
   "notes": "### 🔧 Changes\n- ⚖️ Yggdrasil: Quenching now gives as much shorter forge time as Bellows, and Prospector as many rune drops as Rune Hunter. Each pair adds up to the same total as before."
