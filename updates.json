@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.101",
+  "date": "2026-12-08",
+  "notes": "### 🐛 Fixes\n- 🌳 Yggdrasil's Roots now really starts you with 15M gold per level after Ragnarök, wherever you start. Before, it gave only a few minutes' worth of gold from your starting stage, which was very little."
+ },
+ {
   "version": "1.0.100",
   "date": "2026-12-08",
   "notes": "### ✨ New\n- 💬 Settings has a new Join our Discord button that takes you straight to the Viking Saga Idle RPG Discord."
