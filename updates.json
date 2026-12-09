@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.102",
+  "date": "2026-12-09",
+  "notes": "### ✨ New\n- ⏩ Tower Skip: skip straight past the Tower floors your hero would win in one hit. You get each floor's normal rewards and quest progress, and your ticket is only needed, not spent.\n- ⏩ Tower Skip: skip straight past the Tower floors your hero would win in one hit. It uses one ticket, and you get each floor's normal rewards and quest progress.\n\n### 🔧 Changes\n- 🎨 The loading screen now shows the TrippinTricky Games logo.\n- 🎟️ Tower: every challenge now uses a ticket, win or lose. Beating the bosses on every 10th floor gives 10 tickets, every time.\n- 🎟️ Tower tickets are capped at 10. If you had more, you now have 10."
+ },
+ {
   "version": "1.0.101",
   "date": "2026-12-08",
   "notes": "### 🐛 Fixes\n- 🌳 Yggdrasil's Roots now really starts you with 15M gold per level after Ragnarök, wherever you start. Before, it gave only a few minutes' worth of gold from your starting stage, which was very little."
