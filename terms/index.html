@@ -86,6 +86,15 @@
     background: transparent; color: var(--accent); border: 1px solid var(--accent); border-radius: 6px; padding: 0.2rem 0.7rem;
   }
   footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  footer .studio { display: flex; align-items: center; gap: 12px; margin-bottom: 0.6rem; }
+  footer .studio img { height: 40px; width: auto; }
+  footer .studio .logo-dark { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) footer .studio .logo-light { display: none; }
+    :root:not([data-theme="light"]) footer .studio .logo-dark { display: inline; }
+  }
+  :root[data-theme="dark"] footer .studio .logo-light { display: none; }
+  :root[data-theme="dark"] footer .studio .logo-dark { display: inline; }
 </style>
 </head>
 <body>
@@ -193,7 +202,10 @@
     </div>
   </section>
 
-  <footer>Viking Saga Idle RPG · TrippinTricky Games · <a href="/privacy">Privacy Policy</a></footer>
+  <footer>
+    <div class="studio">Made by <img class="logo-light" src="/img/studio-logo-light.webp" alt="TrippinTricky Games" width="164" height="40"><img class="logo-dark" src="/img/studio-logo.webp" alt="TrippinTricky Games" width="164" height="40"></div>
+    Viking Saga Idle RPG · TrippinTricky Games · <a href="/privacy">Privacy Policy</a>
+  </footer>
 </div>
 
 <script>
