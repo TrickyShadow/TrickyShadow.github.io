@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.103",
+  "date": "2026-12-09",
+  "notes": "### ✨ New\n- 🔬 Yggdrasil has a new Bonuses button in the corner that lists everything your research is boosting.\n\n### 🔧 Changes\n- 🎨 Popups have a fresh look: Quests, Daily Login, the 7 Days Challenge and more now share the new framed style, with a red title banner, and every confirm popup matches.\n- 🎨 Realms, Hero Stats, War Days, Forge upgrades and summon results now use the new popup style too.\n\n### 🐛 Fixes\n- ⏩ Tower Skip now counts your crits and Double Strike, so it skips the floors you clearly one-shot instead of saying there's nothing to skip."
+ },
+ {
   "version": "1.0.102",
   "date": "2026-12-09",
   "notes": "### ✨ New\n- ⏩ Tower Skip: skip straight past the Tower floors your hero would win in one hit. You get each floor's normal rewards and quest progress, and your ticket is only needed, not spent.\n- ⏩ Tower Skip: skip straight past the Tower floors your hero would win in one hit. It uses one ticket, and you get each floor's normal rewards and quest progress.\n\n### 🔧 Changes\n- 🎨 The loading screen now shows the TrippinTricky Games logo.\n- 🎟️ Tower: every challenge now uses a ticket, win or lose. Beating the bosses on every 10th floor gives 10 tickets, every time.\n- 🎟️ Tower tickets are capped at 10. If you had more, you now have 10."
