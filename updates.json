@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.105",
+  "date": "2026-12-10",
+  "notes": "### 🐛 Fixes\n- 💡 Tips no longer all get marked as seen after a restart for players who had forged gear but not read a tip yet."
+ },
+ {
   "version": "1.0.104",
   "date": "2026-12-10",
   "notes": "### ✨ New\n- 🔥 Hero cards now show a player's normal Ragnaröks (◆) and Full Ragnaröks (✦) separately."
