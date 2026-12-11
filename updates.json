@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.111",
+  "date": "2026-12-11",
+  "notes": "### 🔧 Changes\n- 🔷 Pass key rewards now include Well of Urd keys, shared out with the other dungeons' keys.\n- 🔷 Pass key rewards now include Well of Urd keys, shared out with the other dungeons' keys. If you'd already claimed pass tiers, the Well of Urd keys they now include are waiting in your mailbox.\n- 🥚 The Max button on Hatch, Summon and Learn now stops at the top summon level, even at the last Ascension tier. Once you're there it's greyed out, and the other amounts still summon.\n- 📜 Passes now reset every 8 weeks for everyone (the first reset is on February 5) instead of at each Full Ragnarök. Anything you've reached but not claimed is paid out at the reset. Passes you bought before a Full Ragnarök wiped them show as completed until then."
+ },
+ {
   "version": "1.0.110",
   "date": "2026-12-11",
   "notes": "### 🔧 Changes\n- 📜 From your second Full Ragnarök cycle on, the Stage Pass gives fewer gems: 5,000 across its three tracks. Your current cycle keeps its rewards, and runes, shards, keys and tickets stay the same."
