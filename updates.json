@@ -2,12 +2,12 @@
  {
   "version": "1.0.107",
   "date": "2026-12-11",
-  "notes": "### 🎉 First release\n- Viking Saga Idle RPG arrives on Google Play."
+  "notes": "### 🐛 Fixes\n- Behind-the-scenes fixes to keep your progress safe"
  },
  {
   "version": "1.0.106",
   "date": "2026-12-10",
-  "notes": "### 🎉 First release\n- Viking Saga Idle RPG arrives on Google Play."
+  "notes": "### 🐛 Fixes\n- Behind-the-scenes fixes to keep your progress safe"
  },
  {
   "version": "1.0.105",
@@ -147,7 +147,7 @@
  {
   "version": "1.0.78",
   "date": "2026-11-25",
-  "notes": "### 🎉 First release\n- Viking Saga Idle RPG arrives on Google Play."
+  "notes": "### 🐛 Fixes\n- Rarity letters on gear can now be turned off in Settings (Effects)"
  },
  {
   "version": "1.0.77",
@@ -167,7 +167,7 @@
  {
   "version": "1.0.74",
   "date": "2026-11-23",
-  "notes": "### 🎉 First release\n- Viking Saga Idle RPG arrives on Google Play."
+  "notes": "### 🐛 Fixes\n- Einherjar levels bought before the split are now shared between Einherjar Might and Einherjar Vigor"
  },
  {
   "version": "1.0.73",
@@ -177,7 +177,7 @@
  {
   "version": "1.0.72",
   "date": "2026-11-23",
-  "notes": "### 🎉 First release\n- Viking Saga Idle RPG arrives on Google Play."
+  "notes": "### 🐛 Fixes\n- Server fix"
  },
  {
   "version": "1.0.71",
