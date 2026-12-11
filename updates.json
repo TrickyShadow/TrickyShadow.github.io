@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.110",
+  "date": "2026-12-11",
+  "notes": "### 🔧 Changes\n- 📜 From your second Full Ragnarök cycle on, the Stage Pass gives fewer gems: 5,000 across its three tracks. Your current cycle keeps its rewards, and runes, shards, keys and tickets stay the same."
+ },
+ {
   "version": "1.0.109",
   "date": "2026-12-11",
   "notes": "### 🐛 Fixes\n- 📶 Chat sign-in now says why it can't reach the server (a blocked address, your phone's clock, a Wi-Fi login page, a timeout) and what to try, instead of always saying \"Check your connection\"."
