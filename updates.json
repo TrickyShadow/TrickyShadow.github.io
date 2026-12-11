@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.109",
+  "date": "2026-12-11",
+  "notes": "### 🐛 Fixes\n- 📶 Chat sign-in now says why it can't reach the server (a blocked address, your phone's clock, a Wi-Fi login page, a timeout) and what to try, instead of always saying \"Check your connection\"."
+ },
+ {
   "version": "1.0.108",
   "date": "2026-12-11",
   "notes": "### ✨ New\n- 🎟️ Progression Passes: six passes (Stages, Forge, Pets, Mounts, Skills and Dungeons) that pay out as you play. Each has a Free track for everyone, plus Base and Premium tracks you can buy. They last until your next Full Ragnarök.\n\n### 🔧 Changes\n- 🪽 The Hall of Valhalla upgrade Bifröst is now called Valkyrie's Flight, so it's no longer mixed up with the Bifröst realm.\n- 📜 The old Premium Pass is now the Stage Pass. If you bought it, you get the Stage Pass's Premium track free for this Full Ragnarök cycle and the next.\n\n### 🐛 Fixes\n- 🏇 Stable Master and Pet Collector now remember every kind you've owned. Before, merging away your only copy of a kind, ascending or a full Ragnarök lowered your progress."
