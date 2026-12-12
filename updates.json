@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.112",
+  "date": "2026-12-12",
+  "notes": "### 🐛 Fixes\n- 🔷 Players who had claimed early pass tiers often got no Well of Urd keys in their mailbox, because those tiers' keys had all gone to the other dungeons. The mailbox now gives the Well of Urd its fair share of every pass key you claimed: a sixth, rounded up. If you already got some, the rest comes as a new gift.\n- 🔷 Players who had claimed early pass tiers often got no Well of Urd keys in their mailbox, because those tiers' keys had all gone to the other dungeons. Everyone who claimed pass keys now gets at least 10 Well of Urd keys (more if you claimed a lot). If you already got some, the rest comes as a new gift."
+ },
+ {
   "version": "1.0.111",
   "date": "2026-12-11",
   "notes": "### 🔧 Changes\n- 🔷 Pass key rewards now include Well of Urd keys, shared out with the other dungeons' keys.\n- 🔷 Pass key rewards now include Well of Urd keys, shared out with the other dungeons' keys. If you'd already claimed pass tiers, the Well of Urd keys they now include are waiting in your mailbox.\n- 🥚 The Max button on Hatch, Summon and Learn now stops at the top summon level, even at the last Ascension tier. Once you're there it's greyed out, and the other amounts still summon.\n- 📜 Passes now reset every 8 weeks for everyone (the first reset is on February 5) instead of at each Full Ragnarök. Anything you've reached but not claimed is paid out at the reset. Passes you bought before a Full Ragnarök wiped them show as completed until then."
