@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.113",
+  "date": "2026-12-12",
+  "notes": "### ✨ New\n- 📊 Pets and mounts have a new Max stats button next to Sort. It lists every bonus stat they can roll, with the lowest and best roll at level 100.\n- 🃏 The Hero card on the battle screen's \"?\" now shows everything other players' hero cards do: your title, Ragnaröks, forge level, damage and health, pets and mount.\n\n### 🔧 Changes\n- 🌳 Dungeon reward bonuses from research now raise the Well of Urd's Wisdom too, added to your Wisdom bonuses.\n- 🐎 Sleipnir's Stride's description now says how it works: battles are faster while you're below a share of your best stage ever, and the boost comes back every time you're below it.\n- 🐎 Sleipnir's Stride now says how it works: battles are faster up to a stage set by your best stage ever (shown on the upgrade, e.g. \"+30% up to 24-3\"), and the boost comes back every time you're back below it.\n- 🔢 Pet and mount bonus stats now show in brackets what each one reaches at max level, e.g. \"Lifesteal +1.3% (max 2.4%)\".\n\n### 🐛 Fixes\n- 🗝️ After a dungeon fight, the dungeon list now stays where you were instead of jumping back to the top."
+ },
+ {
   "version": "1.0.112",
   "date": "2026-12-12",
   "notes": "### 🐛 Fixes\n- 🔷 Players who had claimed early pass tiers often got no Well of Urd keys in their mailbox, because those tiers' keys had all gone to the other dungeons. The mailbox now gives the Well of Urd its fair share of every pass key you claimed: a sixth, rounded up. If you already got some, the rest comes as a new gift.\n- 🔷 Players who had claimed early pass tiers often got no Well of Urd keys in their mailbox, because those tiers' keys had all gone to the other dungeons. Everyone who claimed pass keys now gets at least 10 Well of Urd keys (more if you claimed a lot). If you already got some, the rest comes as a new gift."
