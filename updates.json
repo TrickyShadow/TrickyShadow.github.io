@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.115",
+  "date": "2026-12-13",
+  "notes": "### 🔧 Changes\n- 🐎 Sleipnir's Stride now counts from the stage Valkyrie's Flight starts you at, instead of from 1-1. With Valkyrie's Flight, the speed-up now covers its share of the way from your start stage to your best stage, so it no longer runs out before you even start."
+ },
+ {
   "version": "1.0.114",
   "date": "2026-12-12",
   "notes": "### 🐛 Fixes\n- 🍀 Master's Touch now always favors the newer, better gear rarity. Before, once a new rarity became the most common drop, the bonus went to the older one instead (for example Norse jumping from 48.5% to 51.7% at forge level 32)."
