@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.116",
+  "date": "2026-12-13",
+  "notes": "### 🔧 Changes\n- 🏆 Clan Wars: Rewards day now shows how many war days each clan won, since days decide the war. The total points are shown smaller underneath."
+ },
+ {
   "version": "1.0.115",
   "date": "2026-12-13",
   "notes": "### 🔧 Changes\n- 🐎 Sleipnir's Stride now counts from the stage Valkyrie's Flight starts you at, instead of from 1-1. With Valkyrie's Flight, the speed-up now covers its share of the way from your start stage to your best stage, so it no longer runs out before you even start."
