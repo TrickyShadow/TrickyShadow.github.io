@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.118",
+  "date": "2026-12-15",
+  "notes": "### ✨ New\n- 🌅 Four new Ragnarök achievements: Twilight Walker (Ragnaröks done), World Ender (Full Ragnaröks), Valiant (total Valor earned, counting what you've spent in the Hall) and Hall Builder (Hall of Valhalla upgrades bought).\n\n### 🔧 Changes\n- 🌙 The power saving screen now wakes with a slide instead of a tap: drag the moon across the track at the bottom. A stray touch no longer wakes the game."
+ },
+ {
   "version": "1.0.117",
   "date": "2026-12-14",
   "notes": "### 🐛 Fixes\n- Yule Calendar: the newest door you missed now always costs 50 gems to open; each missed door before it costs 50 more"
