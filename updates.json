@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.119",
+  "date": "2026-12-17",
+  "notes": "### 🔧 Changes\n- 💚 Healing skills and healing pets now save themselves until your hero is down to half health, instead of firing at the first scratch. They still fire as soon as their cooldown is ready once you're at or below half.\n- 📋 Clan War popups (Clan Members, War Overview, War Rewards) now fit on screen: long lists scroll inside the frame, and there's a ✕ in the corner to close them.\n- ⏩ Tower Skip now sees what you'd really one-shot: it counts the skills every Tower fight opens with (Battle Cry, Berserk, Thunder Strike, Whirlwind, Frost Nova, Execute), Giant Slayer, and every swing that lands before a guardian can strike. It skips every floor you'd clear without being touched."
+ },
+ {
   "version": "1.0.118",
   "date": "2026-12-15",
   "notes": "### ✨ New\n- 🌅 Four new Ragnarök achievements: Twilight Walker (Ragnaröks done), World Ender (Full Ragnaröks), Valiant (total Valor earned, counting what you've spent in the Hall) and Hall Builder (Hall of Valhalla upgrades bought).\n\n### 🔧 Changes\n- 🌙 The power saving screen now wakes with a slide instead of a tap: drag the moon across the track at the bottom. A stray touch no longer wakes the game."
