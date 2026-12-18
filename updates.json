@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.122",
+  "date": "2026-12-18",
+  "notes": "### ✨ New\n- 🌍 Play in Spanish, German, Russian or Korean: pick your language in Settings. Chat messages stay as they were written, with the translate button."
+ },
+ {
   "version": "1.0.121",
   "date": "2026-12-18",
   "notes": "### 🔧 Changes\n- 📱 One account now plays in one place at a time. Opening your saga on another device pauses it on the first one, with a Play here button to take it back."
