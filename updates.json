@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.123",
+  "date": "2026-12-18",
+  "notes": "### 🐛 Fixes\n- 🇩🇪 German: clearer wording in many places, thanks to a player's corrections. Daily quests are now called Tagesaufgaben.\n- 🌅 The Ragnarök info about Full Ragnarök now starts with a capital letter, and is translated in every language.\n- 🌍 More of the clan screens are translated: the clan shop's items and stock, two clan quests, the clan boss's \"bars broken\" header, and the pets' Hatch level. In Russian the pet collection header and the clan quests' Members button no longer squeeze onto several lines."
+ },
+ {
   "version": "1.0.122",
   "date": "2026-12-18",
   "notes": "### ✨ New\n- 🌍 Play in Spanish, German, Russian or Korean: pick your language in Settings. Chat messages stay as they were written, with the translate button."
