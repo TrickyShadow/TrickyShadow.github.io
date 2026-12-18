@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.121",
+  "date": "2026-12-18",
+  "notes": "### 🔧 Changes\n- 📱 One account now plays in one place at a time. Opening your saga on another device pauses it on the first one, with a Play here button to take it back."
+ },
+ {
   "version": "1.0.120",
   "date": "2026-12-18",
   "notes": "### 🔧 Changes\n- 🗝️ Dungeon keys no longer come from Raid rewards, the weekly \"Win 12 dungeon fights\" quest or the gem shop. Your daily keys, ads, passes and the Key Bundle still give them.\n- 🌐 Chat translation now works on any connection. The \"Downloads on Wi-Fi only\" setting is gone, and languages download whenever they're needed.\n- 🌐 Every chat message from other players now has a translate button, so messages that mix two languages can be translated too."
