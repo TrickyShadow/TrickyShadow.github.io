@@ -1,5 +1,10 @@
 [
  {
+  "version": "1.0.124",
+  "date": "2026-12-19",
+  "notes": "### 🔧 Changes\n- ☁️ Your saga is now kept on our server and saved every couple of minutes, so it can't be lost or overwritten by another phone. The game needs an internet connection to play: without one (or while the server is down or being updated) it pauses on a screen that says why, and carries on by itself once it's back."
+ },
+ {
   "version": "1.0.123",
   "date": "2026-12-18",
   "notes": "### 🐛 Fixes\n- 🇩🇪 German: clearer wording in many places, thanks to a player's corrections. Daily quests are now called Tagesaufgaben.\n- 🌅 The Ragnarök info about Full Ragnarök now starts with a capital letter, and is translated in every language.\n- 🌍 More of the clan screens are translated: the clan shop's items and stock, two clan quests, the clan boss's \"bars broken\" header, and the pets' Hatch level. In Russian the pet collection header and the clan quests' Members button no longer squeeze onto several lines."
